@@ -1,0 +1,7 @@
+menu "USB Power Delivery PSU"
+
+rsource "src/Kconfig"
+
+endmenu 
+
+source "Kconfig.zephyr"
